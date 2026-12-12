@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3b0b18">
+  <meta name="description" content="Save the Date: Safreena ♥ Suhail, 09 January 2027. A Moroccan-inspired Nikah invitation.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Safreena &amp; Suhail – Wedding Invitation">
+  <meta property="og:description" content="Join the Nikah celebration of Nafeesath Safreena and Mohammed Suhail on Saturday, 9 January 2027.">
+  <meta property="og:image" content="https://images.pexels.com/photos/27940585/pexels-photo-27940585.jpeg?auto=compress&cs=tinysrgb&w=1200">
+  <title>Safreena &amp; Suhail – Wedding Invitation</title>
+
+  <!-- WEB-SOURCED TYPE: Google Fonts. Change families here if desired. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Pinned animation libraries from cdnjs. The page still works without them. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <style>
+    /* ================================================================
+       THEME EDITS: burgundy / Moroccan / antique gold palette.
+       Fonts, image URLs, map link and music path are marked below.
+       All photographic art and the Islamic geometric texture are
+       sourced from the web and credited in the footer.
+       ================================================================ */
+    :root {
+      --wine-950:#260710;
+      --wine-900:#350915;
+      --wine-850:#410d1d;
+      --wine-800:#501326;
+      --wine-700:#6b1d31;
+      --wine-600:#862c3c;
+      --rose:#ad6668;
+      --rose-soft:#d6a4a0;
+      --gold:#c8a66a;
+      --gold-light:#ecd8a8;
+      --gold-deep:#8f6a37;
+      --parchment:#f5ecdf;
+      --paper:#fbf6ee;
+      --paper-deep:#eadcca;
+      --ink:#3c2022;
+      --muted:#846e65;
+      --serif:"Cormorant Garamond", Georgia, serif;
+      --display:"Bodoni Moda", "Times New Roman", serif;
+      --script:"Great Vibes", cursive;
+      --arabic:"Amiri", serif;
+      --sans:"DM Sans", Arial, sans-serif;
+      --max:600px;
+      /* Wikimedia Commons Islamic geometric pattern. */
+      --zellige:url("https://upload.wikimedia.org/wikipedia/commons/3/3a/Islamic_geometric_pattern.svg");
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:var(--wine-950);scroll-padding-top:10px}
+    body{margin:0;overflow-x:hidden;background:var(--wine-950);color:var(--ink);font-family:var(--serif);-webkit-font-smoothing:antialiased}
+    img{display:block;max-width:100%}
+    a,button{-webkit-tap-highlight-color:transparent}
+    a{color:inherit}
+    .page{width:min(100%,var(--max));margin:0 auto;overflow:hidden;background:var(--parchment);box-shadow:0 0 90px rgba(0,0,0,.48);position:relative}
+    .section{position:relative;text-align:center;padding:74px 26px;isolation:isolate;overflow:hidden}
+    .eyebrow{font:600 9px/1.5 var(--sans);letter-spacing:.31em;text-transform:uppercase}
+    .arabic{font-family:var(--arabic);font-weight:400}
+    .script{font-family:var(--script);font-weight:400}
+    .serif-display{font-family:var(--display)}
+    .section-title{margin:0;color:var(--wine-800);font:400 clamp(42px,10vw,56px)/1 var(--script)}
+    .ornament-rule{width:150px;height:17px;margin:18px auto 22px;position:relative;display:flex;align-items:center;justify-content:center;color:var(--gold)}
+    .ornament-rule:before,.ornament-rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+    .ornament-rule:after{background:linear-gradient(90deg,var(--gold),transparent)}
+    .ornament-rule span{display:block;padding:0 10px;font:18px/1 var(--serif);transform:translateY(-1px)}
+    .pattern:before{content:"";position:absolute;inset:0;z-index:-1;background-image:var(--zellige);background-size:280px auto;background-repeat:repeat;opacity:.075;mix-blend-mode:multiply;pointer-events:none}
+    .grain:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+    .scroll-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:100;background:rgba(255,255,255,.08);pointer-events:none}
+    .scroll-progress span{display:block;width:100%;height:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--gold-deep),var(--gold-light),var(--rose));box-shadow:0 0 10px rgba(236,216,168,.55)}
+
+    /* --------------------------- COVER --------------------------- */
+    .cover{position:relative;min-height:100svh;min-height:100dvh;display:grid;place-items:center;isolation:isolate;overflow:hidden;color:var(--paper);background:var(--wine-900);padding:max(24px,env(safe-area-inset-top)) 23px max(32px,env(safe-area-inset-bottom))}
+    .cover-photo,.cover-shade,.cover-zellige{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+    .cover-photo{z-index:-4;object-fit:cover;object-position:center 44%;transform:scale(1.04);filter:saturate(.94) contrast(1.08)}
+    .cover-shade{z-index:-3;background:linear-gradient(180deg,rgba(38,7,16,.64),rgba(62,8,25,.66) 36%,rgba(38,7,16,.9)),linear-gradient(90deg,rgba(35,5,14,.38),transparent 55%,rgba(35,5,14,.28))}
+    .cover-zellige{z-index:-2;opacity:.2;background-image:var(--zellige);background-size:260px auto;mix-blend-mode:screen;mask-image:linear-gradient(180deg,#000,transparent 92%)}
+    .cover-frame{position:absolute;inset:17px;z-index:2;border:1px solid rgba(221,190,126,.78);pointer-events:none}
+    .cover-frame:before{content:"";position:absolute;inset:7px;border:1px solid rgba(221,190,126,.35)}
+    .cover-frame:after{content:"✧";position:absolute;top:-13px;left:50%;transform:translateX(-50%);font:26px var(--serif);color:var(--gold-light);background:var(--wine-900);padding:0 12px;text-shadow:0 0 12px rgba(236,216,168,.7)}
+    .cover-content{position:relative;z-index:4;width:min(100%,440px);padding:47px 17px 40px;text-align:center}
+    .cover-bismillah{margin:0 auto 29px;color:var(--gold-light);font:31px/1.65 var(--arabic);text-shadow:0 2px 15px rgba(0,0,0,.42)}
+    .cover-kicker{color:#ead8b4;margin:0 0 13px}
+    .cover-monogram{width:76px;height:76px;margin:0 auto 18px;border:1px solid rgba(230,205,155,.82);border-radius:50%;display:grid;place-items:center;color:var(--gold-light);font:32px var(--script);box-shadow:0 0 0 5px rgba(230,205,155,.09),inset 0 0 22px rgba(230,205,155,.08);background:rgba(43,7,17,.37);backdrop-filter:blur(3px)}
+    .cover-names{margin:0;color:#fff7e9;font:400 clamp(61px,15vw,83px)/.84 var(--script);text-shadow:0 4px 28px rgba(0,0,0,.48)}
+    .cover-and{display:block;color:var(--gold-light);font:400 30px/1 var(--script);margin:10px 0 6px}
+    .cover-date{margin:25px 0 0;color:#f4e3c2;font:500 11px/1.7 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+    .cover-note{margin:14px 0 0;color:#f0dfca;font:italic 20px/1.35 var(--serif)}
+    .open-link{margin:35px auto 0;position:relative;z-index:8;display:flex;align-items:center;justify-content:center;gap:15px;width:min(100%,300px);min-height:60px;padding:16px 24px;border-radius:2px;border:1px solid var(--gold-light);outline:1px solid rgba(236,216,168,.3);outline-offset:5px;background:linear-gradient(135deg,#7b2136,#4a0d20 65%,#35101c);color:#fff7e8;text-decoration:none;font:600 10px var(--sans);letter-spacing:.24em;text-transform:uppercase;box-shadow:0 15px 34px rgba(0,0,0,.34),inset 0 0 18px rgba(255,255,255,.06);transition:transform .3s,box-shadow .3s,background .3s}
+    .open-link:after{content:"";position:absolute;inset:4px;border:1px solid rgba(220,190,135,.32);pointer-events:none}
+    .open-link:hover{transform:translateY(-4px);box-shadow:0 22px 42px rgba(0,0,0,.4),0 0 30px rgba(219,188,125,.17)}
+    .open-link:active{transform:scale(.97)}
+    .open-arrow{width:18px;height:18px;border:1px solid rgba(236,216,168,.75);border-radius:50%;display:grid;place-items:center;font:12px var(--serif)}
+    .cover-footer{position:absolute;z-index:4;left:18px;right:18px;bottom:max(22px,env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;color:#e3c99e;font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+    .cover-footer span:last-child{opacity:.78}
+    .gate-panel{position:absolute;top:0;bottom:0;width:50%;z-index:6;pointer-events:none;background:linear-gradient(135deg,rgba(38,7,16,.3),rgba(67,10,28,.08));border-color:rgba(218,187,128,.18);border-style:solid}
+    .gate-panel.left{left:0;border-width:0 1px 0 0;transform-origin:left center}
+    .gate-panel.right{right:0;border-width:0 0 0 1px;transform-origin:right center}
+    .cover-spark{position:absolute;z-index:3;width:5px;height:5px;border-radius:50%;background:var(--gold-light);box-shadow:0 0 11px 3px rgba(236,216,168,.58);pointer-events:none}
+    .spark-a{top:22%;left:17%}.spark-b{top:31%;right:14%;width:3px;height:3px}.spark-c{bottom:24%;left:22%;width:4px;height:4px}.spark-d{bottom:35%;right:18%;width:3px;height:3px}
+
+    /* --------------------------- HERO --------------------------- */
+    .hero{min-height:91svh;min-height:91dvh;position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;color:var(--paper);padding:78px 25px;background:var(--wine-900)}
+    .hero-photo{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:center 48%;transform:scale(1.04);filter:saturate(.9) contrast(1.06)}
+    .hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(34,6,17,.56),rgba(45,7,18,.42) 36%,rgba(37,6,16,.88)),linear-gradient(90deg,rgba(37,6,16,.55),transparent 50%,rgba(37,6,16,.3))}
+    .hero-border{position:absolute;inset:17px;border:1px solid rgba(227,198,143,.7);z-index:1;pointer-events:none}
+    .hero-border:before{content:"";position:absolute;inset:7px;border:1px solid rgba(227,198,143,.25)}
+    .hero-copy{position:relative;z-index:2;width:min(100%,440px);text-shadow:0 3px 20px rgba(0,0,0,.44)}
+    .hero-arabic{margin:0 0 21px;font:30px/1.65 var(--arabic);color:var(--gold-light)}
+    .hero-kicker{margin:0 0 15px;color:#efd9b4}
+    .hero-bride,.hero-groom{margin:0;color:#fff8eb;font:400 clamp(53px,13vw,72px)/.84 var(--script)}
+    .hero-amp{display:block;margin:12px 0 10px;color:var(--gold-light);font:36px var(--script)}
+    .hero-date{margin:25px 0 0;color:#f6e6c8;font:600 11px/1.8 var(--sans);letter-spacing:.17em;text-transform:uppercase}
+    .hero-hijri{display:block;font:19px/1.5 var(--arabic);letter-spacing:0;text-transform:none;color:#e4c99d}
+    .hero-venue{margin:17px auto 0;color:#f3e5d2;font:italic 19px/1.35 var(--serif)}
+    .scroll-cue{margin:34px 0 0;color:#ebd6b2;font:9px var(--sans);letter-spacing:.24em;text-transform:uppercase}
+    .scroll-cue i{display:block;width:1px;height:34px;margin:11px auto 0;background:linear-gradient(var(--gold-light),transparent);animation:scrollPulse 1.7s ease-in-out infinite}
+    @keyframes scrollPulse{0%,100%{transform:scaleY(.55);transform-origin:top;opacity:.5}50%{transform:scaleY(1);opacity:1}}
+
+    /* ---------------------- INVITATION CARD --------------------- */
+    .invitation-section{background:var(--parchment);padding-top:82px;padding-bottom:74px}
+    .invitation-card{position:relative;max-width:480px;margin:0 auto;padding:39px 22px 43px;background:rgba(255,250,242,.92);border:1px solid rgba(166,126,68,.72);box-shadow:0 18px 48px rgba(65,21,24,.11),inset 0 0 0 7px rgba(201,166,106,.08)}
+    .invitation-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(174,137,82,.3);pointer-events:none}
+    .invitation-card:after{content:"";position:absolute;top:-2px;left:50%;width:120px;height:6px;transform:translateX(-50%);background:var(--parchment)}
+    .card-top-ornament{width:86px;height:86px;margin:-67px auto 17px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#711b30,#380b19);border:1px solid var(--gold);box-shadow:0 0 0 6px var(--parchment),0 0 0 7px rgba(172,130,75,.55);color:var(--gold-light);font:34px var(--script)}
+    .invitation-bismillah{margin:0 0 23px;color:var(--wine-700);font:30px/1.7 var(--arabic)}
+    .invitation-copy{max-width:365px;margin:0 auto;color:#563a35;font:italic 21px/1.5 var(--serif)}
+    .invitation-mini{margin:24px 0 7px;color:var(--gold-deep);font:600 9px var(--sans);letter-spacing:.25em;text-transform:uppercase}
+    .invitation-person{margin:0;color:var(--wine-800);font:400 clamp(39px,9vw,49px)/.98 var(--script)}
+    .invitation-detail{margin:10px auto 0;max-width:360px;color:#715950;font:17px/1.42 var(--serif)}
+    .invitation-divider{margin:22px auto;color:var(--gold);font:22px var(--serif)}
+    .fineprint{margin:23px 0 0;color:#977d70;font:10px/1.65 var(--sans);letter-spacing:.08em}
+    .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:13px;align-items:center;max-width:480px;margin:40px auto 0;padding:0 6px}
+    .photo-pair figure{margin:0;position:relative;padding:6px;background:var(--paper);box-shadow:0 11px 26px rgba(60,22,28,.18)}
+    .photo-pair figure:first-child{transform:rotate(-3deg);margin-top:19px}
+    .photo-pair figure:last-child{transform:rotate(3deg);margin-bottom:18px}
+    .photo-pair img{width:100%;height:210px;object-fit:cover}
+    .photo-pair figcaption{padding:8px 3px 4px;color:#8b6e5e;font:italic 15px var(--script)}
+
+    /* ---------------------------- FAMILY ----------------------- */
+    .family-section{color:var(--paper);background:linear-gradient(145deg,var(--wine-800),var(--wine-950));padding-top:80px;padding-bottom:82px}
+    .family-section:before{opacity:.12;background-image:var(--zellige);background-size:260px auto}
+    .family-section .section-title{color:#f1dfc0}
+    .family-section .eyebrow{color:#d9bc8a}
+    .family-grid{display:grid;grid-template-columns:1fr;gap:19px;max-width:470px;margin:31px auto 0}
+    .family-card{position:relative;padding:31px 22px 29px;background:linear-gradient(145deg,rgba(255,244,224,.11),rgba(255,244,224,.035));border:1px solid rgba(218,185,127,.58);box-shadow:inset 0 0 0 6px rgba(255,255,255,.025);backdrop-filter:blur(5px)}
+    .family-card:before{content:"";position:absolute;inset:7px;border:1px solid rgba(218,185,127,.2);pointer-events:none}
+    .family-label{margin:0 0 12px;color:var(--gold-light);font:600 9px var(--sans);letter-spacing:.25em;text-transform:uppercase}
+    .family-name{margin:0;color:#fff5e7;font:400 39px/1.02 var(--script)}
+    .family-detail{margin:12px 0 0;color:#ead9c5;font:17px/1.45 var(--serif)}
+    .family-seal{width:40px;height:40px;margin:19px auto 0;display:grid;place-items:center;border:1px solid rgba(226,194,137,.65);border-radius:50%;color:var(--gold-light);font:20px var(--serif)}
+    .family-address{margin:34px auto 0;color:#d9c3a7;font:15px/1.55 var(--serif)}
+
+    /* ---------------------------- DATE -------------------------- */
+    .date-section{padding:79px 22px;background:var(--wine-900);color:#fff5e6;isolation:isolate}
+    .date-section:before{content:"";position:absolute;inset:0;z-index:-3;background-image:url("https://images.pexels.com/photos/36217349/pexels-photo-36217349.jpeg?auto=compress&cs=tinysrgb&w=1200");background-size:cover;background-position:center 48%;opacity:.17;filter:saturate(.7)}
+    .date-section:after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(45,6,18,.9),rgba(64,9,28,.84))}
+    .date-card{max-width:465px;margin:0 auto;padding:36px 22px 40px;border:1px solid rgba(223,190,132,.66);outline:1px solid rgba(223,190,132,.22);outline-offset:7px;background:rgba(50,8,21,.58);box-shadow:0 18px 55px rgba(0,0,0,.24)}
+    .date-card .section-title{color:#f2ddba}
+    .date-card .eyebrow{color:#d8bb8e}
+    .date-number{margin:17px 0 0;color:#fff4df;font:400 83px/.9 var(--display)}
+    .date-month{margin:7px 0 0;color:#e8cfa9;font:italic 24px var(--serif)}
+    .date-day{margin:0;color:#e7d3b4;font:600 10px var(--sans);letter-spacing:.23em;text-transform:uppercase}
+    .date-hijri{margin:12px 0 0;color:#e7cb9c;font:20px var(--arabic)}
+    .date-time{margin:24px 0 0;color:#f8e8ce;font:400 37px var(--script)}
+    .date-time-label{margin:1px 0 0;color:#d7bd97;font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+    .countdown-title{margin:39px 0 0;color:#f3dfbd;font:400 37px var(--script)}
+    .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin:20px auto 0;max-width:380px}
+    .count-unit{padding:10px 3px;border-right:1px solid rgba(216,188,139,.28)}
+    .count-unit:last-child{border:0}
+    .count-value{display:block;color:#fff6e9;font:400 clamp(26px,7vw,34px)/1 var(--display);font-variant-numeric:tabular-nums}
+    .count-label{display:block;margin-top:7px;color:#d7bc92;font:8px var(--sans);letter-spacing:.16em;text-transform:uppercase}
+
+    /* ---------------------------- TIMELINE ---------------------- */
+    .timeline-section{background:var(--paper);padding-top:77px;padding-bottom:80px}
+    .timeline-intro{max-width:370px;margin:0 auto;color:#81675b;font:italic 18px/1.5 var(--serif)}
+    .timeline{max-width:400px;margin:37px auto 0;text-align:left}
+    .timeline-item{display:grid;grid-template-columns:81px 27px 1fr;gap:13px;min-height:89px;align-items:start}
+    .timeline-time{padding-top:1px;text-align:right;color:var(--wine-700);font:400 26px/1 var(--display)}
+    .timeline-rail{height:100%;display:flex;justify-content:center;position:relative}
+    .timeline-rail:before{content:"";position:absolute;top:0;bottom:-8px;width:1px;background:linear-gradient(var(--gold),rgba(173,132,77,.16))}
+    .timeline-dot{position:relative;z-index:1;margin-top:5px;width:10px;height:10px;border-radius:50%;background:var(--wine-700);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--gold)}
+    .timeline-name{color:#5b3733;font:500 21px/1.08 var(--serif)}
+    .timeline-sub{display:block;margin-top:5px;color:#987c6e;font:italic 14px var(--serif)}
+
+    /* ----------------------------- VENUE ------------------------ */
+    .venue-section{padding-top:79px;padding-bottom:81px;background:var(--parchment)}
+    .venue-photo-wrap{position:relative;max-width:460px;margin:32px auto 27px;padding:9px;border:1px solid rgba(171,128,69,.65);background:#fff9f0;box-shadow:0 17px 39px rgba(64,19,28,.17)}
+    .venue-photo-wrap:before{content:"";position:absolute;inset:4px;border:1px solid rgba(171,128,69,.28);pointer-events:none;z-index:1}
+    .venue-photo{width:100%;height:350px;object-fit:cover;object-position:center 50%;clip-path:polygon(0 0,100% 0,100% 79%,50% 100%,0 79%)}
+    .venue-name{margin:0;color:var(--wine-800);font:400 clamp(42px,10vw,52px)/1 var(--script)}
+    .venue-place{margin:9px 0 0;color:#856a60;font:19px var(--serif)}
+    .scan-row{display:flex;justify-content:center;align-items:center;gap:17px;margin:26px auto 0;max-width:330px}
+    #qrcode{width:90px;height:90px;padding:5px;background:#fff;border:1px solid var(--gold);display:grid;place-items:center;flex:none}
+    #qrcode img{width:78px;height:78px;object-fit:contain}
+    .scan-label{text-align:left;color:var(--wine-800);font:400 29px var(--script)}
+    .scan-hint{display:block;margin-top:3px;color:#927b70;font:9px/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase}
+    .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:25px auto 0}
+    .action{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:13px 19px;border:1px solid var(--gold-deep);background:rgba(255,250,241,.8);color:var(--wine-800);text-decoration:none;font:600 9px var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+    .action.primary{background:linear-gradient(130deg,var(--wine-700),var(--wine-950));color:#fff4e3;border-color:var(--gold)}
+    .action:hover{transform:translateY(-3px);box-shadow:0 9px 20px rgba(60,17,27,.13)}
+
+    /* ----------------------------- CLOSING ---------------------- */
+    .closing{padding:82px 25px 50px;background:linear-gradient(145deg,#4b0d20,#260710);color:#fff4e4}
+    .closing:before{opacity:.13;background-image:var(--zellige);background-size:250px auto}
+    .closing .section-title{color:#f2ddbb}
+    .closing .eyebrow{color:#d9bd8d}
+    .closing-dua{max-width:460px;margin:25px auto 0;color:#f4dfbd;font:26px/1.9 var(--arabic)}
+    .closing-translation{max-width:390px;margin:14px auto 0;color:#ead9c4;font:italic 20px/1.5 var(--serif)}
+    .closing-ameen{margin:16px 0 0;color:var(--gold-light);font:42px var(--script)}
+    .contact-panel{margin:34px auto 0;max-width:440px;padding:25px 18px;border:1px solid rgba(224,190,132,.55);background:rgba(255,244,224,.05)}
+    .contact-panel p{margin:0;color:#ead9c3;font:16px/1.55 var(--serif)}
+    .contact-panel strong{color:#fff3e0;font-weight:600}
+    .credits{max-width:480px;margin:37px auto 0;color:rgba(236,219,191,.7);font:10px/1.65 var(--sans)}
+    .credits a{color:#efd9ad;text-underline-offset:3px}
+    .end-title{margin:27px 0 0;color:#e7cb9b;font:11px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+
+    /* Fixed music control; audio is deliberately muted/off until a tap. */
+    .music-toggle{position:fixed;z-index:50;right:max(15px,calc((100vw - var(--max))/2 + 17px));bottom:max(16px,env(safe-area-inset-bottom));width:52px;height:52px;border-radius:50%;border:1px solid rgba(224,190,132,.88);background:rgba(50,8,21,.92);color:var(--gold-light);display:grid;place-items:center;box-shadow:0 7px 24px rgba(0,0,0,.27);backdrop-filter:blur(10px);cursor:pointer;transition:transform .25s,box-shadow .25s}
+    .music-toggle:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.34)}
+    .music-toggle svg{width:19px;height:19px}
+    .music-toggle.is-playing:after{content:"";position:absolute;inset:-5px;border:1px solid rgba(224,190,132,.45);border-radius:50%;animation:musicPulse 1.8s ease-out infinite}
+    @keyframes musicPulse{0%{transform:scale(.86);opacity:.7}100%{transform:scale(1.28);opacity:0}}
+
+    /* Scroll entrance defaults stay visible if JS or CDNs fail. */
+    .reveal{opacity:1;transform:none}
+    .js-motion .reveal{opacity:0;transform:translateY(28px) scale(.985)}
+    .js-motion .reveal.is-visible{opacity:1;transform:none}
+    .lantern-drift{animation:lanternDrift 6s ease-in-out infinite;transform-origin:50% 0}
+    @keyframes lanternDrift{0%,100%{transform:rotate(-1.5deg) translateY(0)}50%{transform:rotate(1.5deg) translateY(-7px)}}
+    .shine{background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 48%,transparent 62%);background-size:220% 100%;animation:shine 6s ease-in-out infinite}
+    @keyframes shine{0%,55%{background-position:130% 0}100%{background-position:-130% 0}}
+    .floating-petal{position:absolute;z-index:2;pointer-events:none;width:9px;height:14px;border-radius:90% 10% 90% 10%;background:linear-gradient(135deg,#efc3ad,#a94856);opacity:.6;filter:blur(.2px);animation:petalDrift 13s ease-in-out infinite}
+    .petal-one{top:20%;left:8%}.petal-two{top:58%;right:8%;animation-delay:-4s}.petal-three{top:73%;left:14%;animation-delay:-8s}
+    @keyframes petalDrift{0%{transform:translate3d(0,-10px,0) rotate(10deg);opacity:0}18%{opacity:.55}55%{transform:translate3d(24px,55px,0) rotate(190deg)}100%{transform:translate3d(-8px,115px,0) rotate(330deg);opacity:0}}
+
+    @media(min-width:700px){body{padding:28px 0}.page{border-radius:3px}.cover{min-height:950px}.hero{min-height:920px}.family-grid{grid-template-columns:1fr 1fr}.family-card{padding-inline:17px}.music-toggle{right:max(20px,calc((100vw - var(--max))/2 + 20px))}}
+    @media(max-width:370px){.section{padding-left:18px;padding-right:18px}.cover-names{font-size:57px}.timeline{margin-top:28px}.timeline-item{grid-template-columns:67px 22px 1fr;gap:10px}.timeline-name{font-size:19px}.venue-photo{height:300px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js-motion .reveal{opacity:1!important;transform:none!important}}
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <main class="page">
+    <!-- COVER PHOTO: Pexels free photo by Justin Eng (red + gold floral wedding stage). -->
+    <section class="cover grain" aria-label="Wedding invitation cover">
+      <img class="cover-photo" src="https://images.pexels.com/photos/27940585/pexels-photo-27940585.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Burgundy roses and champagne-gold wedding draping" fetchpriority="high">
+      <div class="cover-shade"></div><div class="cover-zellige"></div>
+      <div class="cover-frame"></div>
+      <div class="gate-panel left"></div><div class="gate-panel right"></div>
+      <span class="cover-spark spark-a"></span><span class="cover-spark spark-b"></span><span class="cover-spark spark-c"></span><span class="cover-spark spark-d"></span>
+      <span class="floating-petal petal-one"></span><span class="floating-petal petal-two"></span><span class="floating-petal petal-three"></span>
+      <div class="cover-content">
+        <p class="cover-bismillah arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="eyebrow cover-kicker">A blessed beginning</p>
+        <div class="cover-monogram" aria-hidden="true">S &amp; S</div>
+        <h1 class="cover-names">Safreena<span class="cover-and">&amp;</span>Suhail</h1>
+        <p class="cover-date">Saturday · 09 January 2027<br>Seethangoli · 1 Sha'ban 1448</p>
+        <p class="cover-note">With the blessings of Allah and our families</p>
+        <!-- Reliable native anchor fallback. GSAP only enhances the door-opening transition. -->
+        <a class="open-link" id="openInvite" href="#invitation" aria-label="Open Safreena and Suhail's wedding invitation"><span>Open Invitation</span><span class="open-arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="cover-footer"><span>Save the Date</span><span>09 · 01 · 2027</span></div>
+    </section>
+
+    <!-- HERO: Free Pexels photo by Meryem Şahin, Marrakech illuminated palace interior. -->
+    <section class="hero grain" id="invitation" aria-labelledby="hero-title">
+      <img class="hero-photo" src="https://images.pexels.com/photos/19046029/pexels-photo-19046029.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Illuminated Moroccan palace arches and lanterns at night" loading="eager">
+      <div class="hero-shade"></div><div class="hero-border"></div>
+      <div class="hero-copy">
+        <p class="hero-arabic arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="eyebrow hero-kicker">Together with our families</p>
+        <h2 class="hero-bride">Nafeesath Safreena</h2><span class="hero-amp">&amp;</span><p class="hero-groom">Mohammed Suhail</p>
+        <p class="hero-date">Saturday · 9th January 2027 <span class="hero-hijri arabic" lang="ar" dir="rtl">١ شعبان ١٤٤٨ هـ</span><span class="hero-hijri">1 Sha'ban 1448</span></p>
+        <p class="hero-venue">Nikah at 11:00 am<br>Alliance Convention Centre · Seethangoli</p>
+        <p class="scroll-cue">Scroll to discover<i></i></p>
+      </div>
+    </section>
+
+    <!-- Formal invitation paper. Pattern texture is the credited Wikimedia Commons design. -->
+    <section class="section invitation-section pattern" aria-labelledby="invite-heading">
+      <div class="invitation-card reveal">
+        <div class="card-top-ornament lantern-drift" aria-hidden="true">S&amp;S</div>
+        <p class="invitation-bismillah arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <h2 class="section-title" id="invite-heading">With the blessings of Allah</h2>
+        <div class="ornament-rule"><span>✧</span></div>
+        <p class="invitation-copy">Solicit your esteemed presence with family and friends on the auspicious occasion of wedding ceremony of our Daughter</p>
+        <p class="invitation-mini">Bride</p><p class="invitation-person">Nafeesath Safreena</p>
+        <p class="invitation-detail">Grand D/o Abdulla Pundoor<br>&amp; Late Mohammed Kunhi Bovikanam</p>
+        <div class="invitation-divider">❧</div>
+        <p class="invitation-mini">Groom</p><p class="invitation-person">Mohammed Suhail</p>
+        <p class="invitation-detail">S/O Late Muhammad Soopy Kammandalam<br>Suhail House, R.K road,<br>Seethangoli, P.O Puthige</p>
+        <p class="fineprint">With the duas and love of our families</p>
+      </div>
+      <div class="photo-pair reveal" aria-label="Moroccan and burgundy wedding inspiration photographs">
+        <figure><img src="https://images.pexels.com/photos/36217349/pexels-photo-36217349.jpeg?auto=compress&cs=tinysrgb&w=850" alt="Deep red rose bouquet arranged on an ornate gold table" loading="lazy"><figcaption>Forever begins here</figcaption></figure>
+        <figure><img src="https://images.pexels.com/photos/36872013/pexels-photo-36872013.jpeg?auto=compress&cs=tinysrgb&w=850" alt="Traditional Moroccan arched passage with glowing lanterns" loading="lazy"><figcaption>A touch of Morocco</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- Family details supplied by the user. -->
+    <section class="section family-section pattern" aria-labelledby="family-heading">
+      <p class="eyebrow">With the duas of our loved ones</p>
+      <h2 class="section-title" id="family-heading">Our Families</h2><div class="ornament-rule"><span>✧</span></div>
+      <div class="family-grid">
+        <article class="family-card reveal"><p class="family-label">Bride</p><h3 class="family-name">Nafeesath Safreena</h3><p class="family-detail">Grand D/o Abdulla Pundoor<br>&amp; Late Mohammed Kunhi Bovikanam</p><span class="family-seal" aria-hidden="true">✧</span></article>
+        <article class="family-card reveal"><p class="family-label">Groom</p><h3 class="family-name">Mohammed Suhail</h3><p class="family-detail">S/O Late Muhammad Soopy Kammandalam<br>Suhail House, R.K road,<br>Seethangoli, P.O Puthige</p><span class="family-seal" aria-hidden="true">✧</span></article>
+      </div>
+      <p class="family-address">With the blessings of<br><strong>Mr. Hasinar pilikkudlu &amp; Mrs Safeena</strong><br>Darul Abrar, Alangol, P.O Nekraje</p>
+    </section>
+
+    <!-- Date and live countdown. -->
+    <section class="section date-section" aria-labelledby="date-heading">
+      <div class="date-card reveal">
+        <p class="eyebrow">Please save our date</p><h2 class="section-title" id="date-heading">The Nikah</h2><div class="ornament-rule"><span>✧</span></div>
+        <p class="date-day">Saturday</p><p class="date-number">09</p><p class="date-month">January 2027</p>
+        <p class="date-hijri arabic" lang="ar" dir="rtl">١ شعبان ١٤٤٨ هـ</p>
+        <p class="date-time">11:00 am</p><p class="date-time-label">Nikah Ceremony</p>
+        <h3 class="countdown-title">Counting the days</h3>
+        <div class="countdown" role="timer" aria-live="off" aria-label="Countdown to the Nikah">
+          <div class="count-unit"><span class="count-value" id="days">---</span><span class="count-label">Days</span></div>
+          <div class="count-unit"><span class="count-value" id="hours">--</span><span class="count-label">Hours</span></div>
+          <div class="count-unit"><span class="count-value" id="minutes">--</span><span class="count-label">Minutes</span></div>
+          <div class="count-unit"><span class="count-value" id="seconds">--</span><span class="count-label">Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venue section: Moroccan courtyard photo is decorative, not a photograph of the actual venue. -->
+    <section class="section venue-section pattern" id="location" aria-labelledby="venue-heading">
+      <p class="eyebrow" style="color:var(--gold-deep)">We look forward to welcoming you</p><h2 class="section-title" id="venue-heading">The Venue</h2><div class="ornament-rule"><span>✧</span></div>
+      <div class="venue-photo-wrap reveal"><img class="venue-photo" src="https://images.pexels.com/photos/35179854/pexels-photo-35179854.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Traditional Moroccan courtyard seen through a carved archway" loading="lazy"></div>
+      <h3 class="venue-name">Alliance Convention Centre</h3><p class="venue-place">Seethangoli</p>
+      <div class="scan-row"><div id="qrcode" aria-label="QR code for venue location"><span style="font:9px var(--sans);color:#8b7565">MAP QR</span></div><div class="scan-label">Scan for Location<span class="scan-hint">Open the venue in Google Maps</span></div></div>
+      <div class="actions"><a class="action primary" id="mapsButton" href="https://www.google.com/maps/search/?api=1&amp;query=Alliance+Convention+Centre%2C+Seethangoli" target="_blank" rel="noopener noreferrer">Open in Maps ↗</a><a class="action" id="directionsButton" href="https://www.google.com/maps/search/?api=1&amp;query=Alliance+Convention+Centre%2C+Seethangoli" target="_blank" rel="noopener noreferrer">Get Directions</a></div>
+    </section>
+
+    <!-- Only the Nikah time is confirmed in supplied details. -->
+    <section class="section timeline-section" aria-labelledby="timeline-heading">
+      <p class="eyebrow" style="color:var(--gold-deep)">A day made special</p><h2 class="section-title" id="timeline-heading">The Celebration</h2><div class="ornament-rule"><span>✧</span></div>
+      <p class="timeline-intro">We look forward to sharing this blessed occasion with you.</p>
+      <div class="timeline">
+        <div class="timeline-item reveal"><div class="timeline-time">11:00</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div class="timeline-name">Nikah Ceremony<span class="timeline-sub">11:00 am · Confirmed</span></div></div>
+        <div class="timeline-item reveal"><div class="timeline-time">TBC</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div class="timeline-name">Further programme<span class="timeline-sub">Additional details to be announced</span></div></div>
+      </div>
+    </section>
+
+    <section class="section closing pattern" aria-labelledby="closing-heading">
+      <p class="eyebrow">May this union be filled with barakah</p><h2 class="section-title" id="closing-heading">With Love &amp; Duas</h2><div class="ornament-rule"><span>✧</span></div>
+      <p class="closing-dua arabic" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+      <p class="closing-translation">May Allah bless you both, shower His blessings upon you, and unite you in goodness.</p><p class="closing-ameen">Ameen</p>
+      <div class="contact-panel"><p><strong>Mr. Hasinar pilikkudlu &amp; Mrs Safeena</strong><br>Darul Abrar, Alangol, P.O Nekraje<br>Mobile: <a href="tel:+919747849747">9747849747</a></p><div class="actions"><a class="action primary" href="tel:+919747849747">Call the Family</a><a class="action" href="https://wa.me/919747849747" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
+      <p class="credits"><strong>Image and pattern credits</strong><br>
+        Wedding stage with red flowers and gold draping: Justin Eng, <a href="https://www.pexels.com/photo/a-wedding-stage-decorated-with-red-and-gold-flowers-27940585/" target="_blank" rel="noopener">Pexels</a>.<br>
+        Illuminated Moroccan palace interior: Meryem Şahin, <a href="https://www.pexels.com/photo/illuminated-interior-of-a-palace-19046029/" target="_blank" rel="noopener">Pexels</a>.<br>
+        Red rose bouquet: Nurgül Kelebek, <a href="https://www.pexels.com/photo/elegant-red-rose-bouquet-on-gold-table-at-wedding-36217349/" target="_blank" rel="noopener">Pexels</a>.<br>
+        Moroccan hallway and lanterns: Zak H, <a href="https://www.pexels.com/photo/elegant-moroccan-hallway-with-archways-and-lanterns-36872013/" target="_blank" rel="noopener">Pexels</a>.<br>
+        Moroccan courtyard: Akram Ouahmane, <a href="https://www.pexels.com/photo/beautiful-moroccan-courtyard-with-archway-35179854/" target="_blank" rel="noopener">Pexels</a>. Pexels photos are marked free on their source pages; see the <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels licence</a>.<br>
+        Islamic geometric pattern: Moelja, <a href="https://commons.wikimedia.org/wiki/File:Islamic_geometric_pattern.svg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. The pattern is used as a low-opacity repeating texture without modification; the licence requires attribution and share-alike when adapted.
+      </p>
+      <p class="end-title">Save the Date · Safreena ♥ Suhail · 09 January 2027</p>
+    </section>
+  </main>
+
+  <!-- Optional music: place your licensed MP3 at assets/wedding-melody.mp3. -->
+  <audio id="bgMusic" src="assets/wedding-melody.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music" aria-pressed="false" title="Play background music">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+  </button>
+
+  <script>
+  (() => {
+    "use strict";
+    const MAPS_LINK = "[MAPS_LINK_HERE]"; // Replace with the exact Google Maps share URL.
+    const MAP_FALLBACK = "https://www.google.com/maps/search/?api=1&query=Alliance+Convention+Centre%2C+Seethangoli";
+    const MAP_DESTINATION = MAPS_LINK.startsWith("https://") ? MAPS_LINK : MAP_FALLBACK;
+    const WEDDING_DATE = "2027-01-09T11:00:00+05:30";
+    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const $ = (s, root=document) => root.querySelector(s);
+    const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+
+    // Keep Maps buttons and generated QR destination identical.
+    ["#mapsButton", "#directionsButton"].forEach(selector => { const node=$(selector); if(node) node.href=MAP_DESTINATION; });
+    const qr = $("#qrcode");
+    if(qr){ const qrImg=document.createElement("img"); qrImg.alt="Scan to open the venue in Google Maps"; qrImg.loading="lazy"; qrImg.src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&margin=4&data="+encodeURIComponent(MAP_DESTINATION); qrImg.onerror=()=>{qr.innerHTML="<span style='font:9px DM Sans,sans-serif;color:#8b7565'>MAP QR</span>"}; qr.innerHTML=""; qr.appendChild(qrImg); }
+
+    // Countdown to 9 January 2027 at 11:00 am IST.
+    const target=new Date(WEDDING_DATE).getTime();
+    const nums={days:$("#days"),hours:$("#hours"),minutes:$("#minutes"),seconds:$("#seconds")};
+    function updateCountdown(){
+      let left=Math.max(0,target-Date.now());
+      const d=Math.floor(left/86400000); left%=86400000;
+      const h=Math.floor(left/3600000); left%=3600000;
+      const m=Math.floor(left/60000); left%=60000;
+      const s=Math.floor(left/1000);
+      if(nums.days) nums.days.textContent=String(d).padStart(3,"0");
+      if(nums.hours) nums.hours.textContent=String(h).padStart(2,"0");
+      if(nums.minutes) nums.minutes.textContent=String(m).padStart(2,"0");
+      if(nums.seconds) nums.seconds.textContent=String(s).padStart(2,"0");
+    }
+    updateCountdown(); window.setInterval(updateCountdown,1000);
+
+    // Scroll progress bar.
+    const progress=$("#scrollProgress"); let progressTick=false;
+    window.addEventListener("scroll",()=>{
+      if(progressTick) return; progressTick=true;
+      requestAnimationFrame(()=>{const max=document.documentElement.scrollHeight-window.innerHeight; const pct=max>0?window.scrollY/max:0; if(progress) progress.style.transform=`scaleX(${Math.min(1,Math.max(0,pct))})`; progressTick=false;});
+    },{passive:true});
+
+    // Optional sound control; stays off until a real user gesture.
+    const music=$("#bgMusic"), musicBtn=$("#musicToggle");
+    if(music && musicBtn){
+      musicBtn.addEventListener("click",async()=>{
+        if(music.paused){
+          try{await music.play();musicBtn.classList.add("is-playing");musicBtn.setAttribute("aria-pressed","true");musicBtn.setAttribute("aria-label","Pause background music");musicBtn.title="Pause background music";}
+          catch(e){musicBtn.setAttribute("aria-label","Add the music file to assets/wedding-melody.mp3");musicBtn.title="Add assets/wedding-melody.mp3 to enable music";}
+        }else{music.pause();musicBtn.classList.remove("is-playing");musicBtn.setAttribute("aria-pressed","false");musicBtn.setAttribute("aria-label","Play background music");musicBtn.title="Play background music";}
+      });
+    }
+
+    // GSAP enhancement. If the CDN cannot load, the native #invitation anchor still opens.
+    const open=$("#openInvite"), hero=$("#invitation");
+    function showMotionFallback(){
+      document.documentElement.classList.add("js-motion");
+      if("IntersectionObserver" in window){
+        const obs=new IntersectionObserver((entries)=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");obs.unobserve(entry.target);}}),{threshold:.13});
+        $$(".reveal").forEach(el=>obs.observe(el));
+      }else $$(".reveal").forEach(el=>el.classList.add("is-visible"));
+    }
+
+    window.addEventListener("load",()=>{
+      if(reduced){$$(".reveal").forEach(el=>el.classList.add("is-visible"));return;}
+      if(!window.gsap){showMotionFallback();return;}
+      const gsap=window.gsap;
+      if(window.ScrollTrigger) gsap.registerPlugin(window.ScrollTrigger);
+      // Main entrance timeline.
+      const master=gsap.timeline({defaults:{ease:"power3.out"}});
+      master.fromTo(".cover-photo",{scale:1.14},{scale:1.045,duration:2.8,ease:"power2.out"},0)
+        .fromTo(".cover-frame",{autoAlpha:0,scale:.94},{autoAlpha:1,scale:1,duration:1.2},.15)
+        .fromTo(".cover-bismillah",{y:24,autoAlpha:0,filter:"blur(8px)"},{y:0,autoAlpha:1,filter:"blur(0px)",duration:1.15},.38)
+        .fromTo(".cover-kicker",{y:15,autoAlpha:0},{y:0,autoAlpha:1,duration:.8},.72)
+        .fromTo(".cover-monogram",{scale:.55,rotation:-25,autoAlpha:0},{scale:1,rotation:0,autoAlpha:1,duration:1.05,ease:"back.out(1.7)"},.82)
+        .fromTo(".cover-names",{y:38,autoAlpha:0,filter:"blur(7px)"},{y:0,autoAlpha:1,filter:"blur(0px)",duration:1.35,ease:"power4.out"},1.02)
+        .fromTo(".cover-date,.cover-note",{y:19,autoAlpha:0},{y:0,autoAlpha:1,duration:.9,stagger:.14},1.45)
+        .fromTo(".open-link",{y:25,scale:.92,autoAlpha:0},{y:0,scale:1,autoAlpha:1,duration:1.05,ease:"back.out(1.4)"},1.72)
+        .fromTo(".cover-footer",{autoAlpha:0},{autoAlpha:1,duration:.8},2.0);
+      gsap.to(".cover-photo",{scale:1.11,duration:18,repeat:-1,yoyo:true,ease:"sine.inOut",delay:2.7});
+      gsap.to(".cover-spark",{opacity:.25,scale:.65,duration:1.5,repeat:-1,yoyo:true,stagger:.28,ease:"sine.inOut"});
+      gsap.to(".cover-monogram",{y:-5,duration:3.4,repeat:-1,yoyo:true,ease:"sine.inOut",delay:2.4});
+      gsap.to(".hero-photo",{scale:1.16,duration:20,repeat:-1,yoyo:true,ease:"sine.inOut"});
+      gsap.to(".hero-border",{opacity:.72,duration:2.8,repeat:-1,yoyo:true,ease:"sine.inOut"});
+      gsap.to(".card-top-ornament",{rotation:5,duration:4,repeat:-1,yoyo:true,ease:"sine.inOut"});
+      if(window.ScrollTrigger){
+        $$(".reveal").forEach((el,i)=>gsap.fromTo(el,{autoAlpha:0,y:36,scale:.975},{autoAlpha:1,y:0,scale:1,duration:1.05,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 88%",once:true},delay:(i%3)*.055}));
+        gsap.to(".hero-photo",{yPercent:-9,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
+        gsap.utils.toArray(".timeline-item").forEach((el,i)=>gsap.fromTo(el,{x:i%2===0?-22:22,autoAlpha:0},{x:0,autoAlpha:1,duration:.85,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 88%",once:true}}));
+      }else{
+        showMotionFallback();
+      }
+      // Accessible open action: a brief double-door reveal, then scroll. Native hash link remains fallback.
+      if(open && hero){
+        open.addEventListener("click",event=>{
+          if(!window.gsap || reduced) return;
+          event.preventDefault();
+          const tl=gsap.timeline({onComplete:()=>{history.replaceState(null,"","#invitation");hero.scrollIntoView({behavior:"smooth",block:"start"});}});
+          tl.to(".gate-panel.left",{xPercent:-112,rotationY:-18,duration:1.08,ease:"power3.inOut"},0)
+            .to(".gate-panel.right",{xPercent:112,rotationY:18,duration:1.08,ease:"power3.inOut"},0)
+            .to(".cover-content",{y:-18,scale:.98,autoAlpha:0,duration:.66,ease:"power2.in"},.55)
+            .to(".cover-shade",{autoAlpha:.2,duration:.65},.48);
+        },{passive:false});
+      }
+    },{once:true});
+
+    // Gold-dust particles: light canvas, capped DPR and modest particle count.
+    const cover=$(".cover");
+    if(cover && !reduced){
+      const canvas=document.createElement("canvas"); canvas.setAttribute("aria-hidden","true");
+      Object.assign(canvas.style,{position:"absolute",inset:"0",width:"100%",height:"100%",zIndex:"3",pointerEvents:"none"}); cover.appendChild(canvas);
+      const ctx=canvas.getContext("2d"); let w=0,h=0,dpr=1,raf=0,active=true; const motes=[];
+      function sizeCanvas(){const r=cover.getBoundingClientRect();w=r.width;h=r.height;dpr=Math.min(window.devicePixelRatio||1,1.5);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);motes.length=0;for(let i=0;i<22;i++)motes.push({x:Math.random()*w,y:Math.random()*h,r:.45+Math.random()*1.5,v:.16+Math.random()*.42,a:.16+Math.random()*.48,p:Math.random()*Math.PI*2});}
+      function draw(){if(!active)return;ctx.clearRect(0,0,w,h);for(const m of motes){m.y-=m.v;m.x+=Math.sin(m.p+=.008)*.12;if(m.y<-8){m.y=h+8;m.x=Math.random()*w;}ctx.beginPath();ctx.arc(m.x,m.y,m.r,0,Math.PI*2);ctx.fillStyle=`rgba(237,211,157,${m.a*(.55+.45*Math.sin(m.p))})`;ctx.shadowBlur=7;ctx.shadowColor="rgba(224,190,132,.65)";ctx.fill();}ctx.shadowBlur=0;raf=requestAnimationFrame(draw);}
+      sizeCanvas();draw();window.addEventListener("resize",sizeCanvas,{passive:true});
+      if("IntersectionObserver" in window){const io=new IntersectionObserver(entries=>{active=entries[0].isIntersecting;if(active&&!raf)draw();if(!active&&raf){cancelAnimationFrame(raf);raf=0;}},{threshold:0});io.observe(cover);}
+    }
+  })();
+  </script>
+</body>
+</html>
